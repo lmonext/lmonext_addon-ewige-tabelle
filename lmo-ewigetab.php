@@ -2,7 +2,7 @@
 /**
  * Project: LMOnext
  * Filename: addon/ewige/lmo-ewigetab.php
- * Fileversion: 1.3.2
+ * Fileversion: 1.3.3
  *
  * PHP version 8.2
  *
@@ -20,7 +20,7 @@
  *   $ewige_view     = 'eternal';  // 'eternal' (Summe) oder 'verlauf' (Matrix)
  *   $ewige_template = 'standard'; // optional, Standard je nach view
  *   $wertung        = 'pkt2';    // optional, Standard 'pkt' (historische Punkte)
- *   include('/PfadZuLMOnext/addon/ewige/lmo-ewigetab.php');
+ *   include('/PfadZuLMOnext/addon/ewige-tabelle/lmo-ewigetab.php');
  *
  * Variante 2 – per IFrame (über den zentralen Standalone-Controller, siehe
  * addon-run.php im Projekt-Root - direkte Aufrufe der .php-Datei sind aus
@@ -35,7 +35,7 @@
  *                  Saison. Standard: 'eternal'.
  *   ewige_template Template-Name ohne Endung (Standard je nach view:
  *                  eternal -> 'standard', verlauf -> 'matrix'), Datei muss
- *                  unter /addon/ewige/templates/{name}.tpl.php liegen.
+ *                  unter /addon/ewige-tabelle/templates/{name}.tpl.php liegen.
  *   wertung        Nur für ewige_view='eternal': 'pkt' (historische Original-
  *                  Punkte, Standard), 'pkt2' (immer 2-Punkte-System) oder
  *                  'pkt3' (immer 3-Punkte-System) - bestimmt Sortierung/Rang.
@@ -129,7 +129,7 @@ if ($ewigeIsDirectCall) {
 /**
  * Team-Logo mit korrektem URL-Präfix (wie miniLogoImg in lmo-minitab.php,
  * aber für die ewige Tabelle). findTeamLogoPathFrontend() liefert Pfade
- * relativ zum Projekt-Root, dieses Addon liegt aber unter addon/ewige/.
+ * relativ zum Projekt-Root, dieses Addon liegt aber unter addon/ewige-tabelle/.
  */
 function ewigeLogoImg(int $teamId) : string
 {

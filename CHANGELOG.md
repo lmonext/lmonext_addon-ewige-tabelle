@@ -8,6 +8,10 @@ Die vollständige Entwicklungshistorie bis zur Extraktion steht im
 CHANGELOG.md des LMOnext-Kernprojekts unter den Abschnitten
 `addon/ewige/*`.
 
+## Version 1.3.3
+
+- Kommentar-Korrektur (kein Funktionsunterschied): lmo-ewigetab.php nennt in den Aufrufbeispielen jetzt den tatsächlichen Ordnernamen "ewige-tabelle" (include-Pfad, Template-Pfad). Vorher stand dort der alte Ordnername "ewige".
+
 ## Aktuelle Version: 1.0.2
 
 - Als eigenständiges addon.json-Paket verpackt (Templates/Sprachdateien

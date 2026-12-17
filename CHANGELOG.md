@@ -8,6 +8,10 @@ Die vollständige Entwicklungshistorie bis zur Extraktion steht im
 CHANGELOG.md des LMOnext-Kernprojekts unter den Abschnitten
 `addon/ewige/*`.
 
+## Version 1.3.4
+
+- homepage in addon.json zeigt auf die umbenannte GitHub-Organisation (github.com/lmonext/...), damit der Update-Check im Addon-Manager Releases ohne Umweg über die alte Adresse findet (addon.json).
+
 ## Version 1.3.3
 
 - Kommentar-Korrektur (kein Funktionsunterschied): lmo-ewigetab.php nennt in den Aufrufbeispielen jetzt den tatsächlichen Ordnernamen "ewige-tabelle" (include-Pfad, Template-Pfad). Vorher stand dort der alte Ordnername "ewige".
